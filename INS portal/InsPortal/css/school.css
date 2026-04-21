@@ -1,0 +1,318 @@
+﻿body 
+{
+	background-color: #F1F1F1;
+    color: #222222;
+    margin:0px;
+    font-family:Arial,Helvetica,Sans-serif;
+}
+.topbar
+{
+	display: table;
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    margin:15px 0px;
+}
+.leftsec
+{
+	float:left;
+	min-height:200px;
+	
+}
+.leftsec ul
+{
+	list-style-type:none;
+	padding:0px;
+	margin:0px;
+	width:65px;
+	
+}
+.leftsec ul li
+{
+	padding:10px 0px 5px 12px;
+	border-left:5px solid #F1F1F1;
+}
+.leftsec ul li:hover
+{
+	background-color:White;
+	border-left:5px solid #fff;
+}
+
+.rightsec
+{
+   background-color: #FFFFFF;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    min-height:530px;
+    overflow: auto;
+    position: relative;
+    margin-left: 64px;
+}
+.logo
+{
+	float:left;
+	margin-left:10px;
+}
+.logo h1
+{
+	margin:0px 20px;
+	font:bold 30px verdana;
+}
+.bottombar
+{
+	padding:20px 0px;
+	margin-left:65px;
+	color:#999;
+	 font-size: 14px;
+    line-height:22px;
+}
+.logout
+{
+	float:right;
+	color:#999;
+	font-size:15px;
+	margin:20px 20px 0px 0px ;
+}
+.btnlogout
+{
+	padding:5px 10px;
+	background-color:#43B9C9;
+	border-radius:10px;
+	color:White;
+	text-decoration:none;
+}
+.header_main {
+    background-image: url("../images/headerbg.png");
+    border-bottom: 5px solid rgba(0, 0, 0, 0.06);
+    border-top: 5px solid #FFFFFF;
+    margin: 0 5px;
+    overflow: visible;
+}
+.header_main h2 {
+    color: #222222;
+    font-family: Roboto,helvetica,arial,sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 31px;
+    margin: 0;
+    padding: 19px 0 15px 15px;
+    text-transform: uppercase;
+}
+.textbox_login
+{border: 1px solid #929495;
+    border-radius: 0px 0px 0px 0px;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.06) inset, 0 0 0px #95A2A7 inset;
+    display: block;
+    margin: 3px 0 4px;
+    padding: 3px 6px;
+    width: 270px;
+    color: #444444;
+    float:left;
+}
+.textbox
+{border: 1px solid #929495;
+    border-radius: 0px 0px 0px 0px;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.06) inset, 0 0 0px #95A2A7 inset;
+    display: block;
+    margin: 0px 0 4px;
+    padding: 0px 0px;
+    width: 170px;
+    color: #444444;
+    float:left;
+}
+.ddlcss {
+   border: 1px solid #929495;
+    border-radius: 0px 0px 0px 0px;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.06) inset, 0 0 0px #95A2A7 inset;
+    color: #444444;
+    display: block;
+    margin: 3px 0 4px;
+    padding: 3px 6px;
+    width: 284px;
+}
+.mainlogbtn
+{ 
+    background: #4D90FE; /* Old browsers */
+    background:-moz-linear-gradient(center top , #4D90FE, #4787ED);/* FF3.6+ */
+    background: -webkit-gradient(center top , #4D90FE, #4787ED); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(center top , #4D90FE, #4787ED); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(center top , #4D90FE, #4787ED); /* Opera 11.10+ */
+    background: -ms-linear-gradient(center top , #4D90FE, #4787ED); /* IE10+ */
+    background: linear-gradient(center top , #4D90FE, #4787ED); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#4D90FE', endColorstr='#4787ED',GradientType=1 ); /* IE6-9 */
+    border: 1px solid transparent;
+    color: #FFFFFF;
+    text-shadow: 0 1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border-radius:5px;
+    cursor:pointer;
+    padding:6px;
+    width:100px;
+}
+.mainlogbtn_active
+{ text-decoration: none;
+     background: #12C42B; /* Old browsers */
+    background:-moz-linear-gradient(center top , #21F23F, #12C42B);/* FF3.6+ */
+    background: -webkit-gradient(center top , #21F23F, #12C42B); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(center top , #21F23F, #12C42B); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(center top , #21F23F, #12C42B); /* Opera 11.10+ */
+    background: -ms-linear-gradient(center top , #21F23F, #12C42B); /* IE10+ */
+    background: linear-gradient(center top , #21F23F, #12C42B); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#21F23F', endColorstr='#12C42B',GradientType=1 ); /* IE6-9 */
+    border: 1px solid transparent;
+    color: #FFFFFF;
+    text-shadow: 0 1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border-radius:5px;
+    cursor:pointer;
+    padding:3px;
+    width:60px;
+}
+.mainlogbtn_inactive
+{ text-decoration: none;
+    background: #4D90FE; /* Old browsers */
+    background:-moz-linear-gradient(center top , #FA4E37, #F12509);/* FF3.6+ */
+    background: -webkit-gradient(center top , #FA4E37, #F12509); /* Chrome,Safari4+ */
+    background: -webkit-linear-gradient(center top , #FA4E37, #F12509); /* Chrome10+,Safari5.1+ */
+    background: -o-linear-gradient(center top , #FA4E37, #F12509); /* Opera 11.10+ */
+    background: -ms-linear-gradient(center top , #FA4E37, #F12509); /* IE10+ */
+    background: linear-gradient(center top , #FA4E37, #F12509); /* W3C */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#FA4E37', endColorstr='#F12509',GradientType=1 ); /* IE6-9 */
+    border: 1px solid transparent;
+    color: #FFFFFF;
+    text-shadow: 0 1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border-radius:5px;
+    cursor:pointer;
+    padding:3px;
+    width:60px;
+}
+.topbar_login
+{
+	float: left;
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.08);
+    padding:10px 0px;
+}
+.topbar_login h3
+{
+	float:right;
+}
+.logintable
+{background: none repeat scroll 0 0 #FEFEFE;
+    border-bottom: 1px solid #DDE0E8;
+    border-top: 1px solid #DDE0E8;
+    margin: 35px 35px;
+    margin: 0 auto;
+    border-radius: 5px 5px 5px 5px;
+    border: 1px solid #C3D4DB;
+    border-style: none solid solid;
+    border-width: 1px;
+    box-shadow: 0 0 1px rgba(0, 0, 0, 0.15);
+    color: #444444;	
+    margin-top:20px;
+}
+.divlogin
+ {
+    color: #999999;
+    float: left;
+    font-family: Arial,Helvetica,Sans-serif;
+    margin-top:80px;
+    width: 100%;
+    min-height:430px;
+}
+.container
+{
+	width:900px;
+	margin:0px auto;
+}
+.divloginlabel {
+    display: block;
+    font-size: 12px;
+    line-height:22px;
+    margin: 10px 0 0 6px;
+}
+.editbtn {
+    padding: 4px;
+    width:60px;
+}
+/* Grid container */
+.grdcss {
+    margin-top: 10px;
+    table-layout: auto;
+    width: 100%;
+    border-collapse: collapse; /* ensures lines align perfectly */
+    float: left;
+    font-size: 12px;
+}
+
+/* Header styling */
+.grdcss th {
+    background: linear-gradient(90deg, #4CAF50 0%, #2E7D32 100%);
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 10px;
+    text-align: left;
+    border-bottom: 2px solid #2E7D32; /* strong line under header */
+}
+
+/* Table rows */
+.grdcss tr {
+    background-color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+/* Alternate rows for clarity */
+.grdcss tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Add a line under every record */
+.grdcss tr td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd; /* thin gray line under each row */
+    word-wrap: break-word;
+}
+
+/* Hover effect */
+.grdcss tr:hover {
+    background-color: #E2F2F4;
+}
+
+/* Modify button */
+.grdcss .editbtn {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    background-color: #FF9800;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.grdcss .editbtn:hover {
+    background-color: #e68a00;
+}
+
+/* Inactive button */
+.grdcss .mainlogbtn_inactive {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.grdcss .mainlogbtn_inactive:hover {
+    background-color: #d32f2f;
+}
+
+
+
+ <add name="ConnectionString" connectionString="Provider=sqloledb; Data Source=.; Initial Catalog=SCHOOLMANAGEMENT; User ID=sa; Password=editor"/>
